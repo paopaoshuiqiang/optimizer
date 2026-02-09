@@ -39,7 +39,7 @@ for fund in fund_ids:
         # 每只基金随机持有30-50只股票
         holdings_num = np.random.randint(30, 51)
         held_stocks = np.random.choice(stock_ids, size=holdings_num, replace=False)
-
+## 测试回退
         # 生成随机持仓权重（归一化）
         weights = np.random.rand(holdings_num)
         weights /= weights.sum()
